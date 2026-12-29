@@ -1,0 +1,9 @@
+network,trained_on,tested_on,split,domain,images,mDICE,mIoU,mDICE_native,mIoU_native,img_size,checkpoint,evaluated_at
+MK_UNet,ClinicDB,ClinicDB,test,in-domain,62,0.937178,0.886595,0.931700,0.877234,352,ClinicDB_MK_UNet_bs8_lr0.0005_e200_augTrue_run1_t023707-best.pth,2026-12-28T15:32:12
+MK_UNet,ClinicDB,ColonDB,test,unseen,38,0.575344,0.474358,0.571341,0.469547,352,ClinicDB_MK_UNet_bs8_lr0.0005_e200_augTrue_run1_t023707-best.pth,2026-12-28T15:32:23
+MK_UNet,ColonDB,ClinicDB,test,unseen,62,0.687170,0.593176,0.683958,0.588247,352,ColonDB_MK_UNet_bs8_lr0.0005_e200_augTrue_run1_t055810-best.pth,2026-12-28T15:32:48
+MK_UNet,ColonDB,ColonDB,test,in-domain,38,0.911416,0.844932,0.900471,0.827683,352,ColonDB_MK_UNet_bs8_lr0.0005_e200_augTrue_run1_t055810-best.pth,2026-12-28T15:32:59
+MK_UNet_PP,ColonDB,ClinicDB,test,unseen,62,0.625274,0.528783,0.621830,0.522603,352,ColonDB_MK_UNet_PP_bs8_lr0.0005_e200_augTrue_run1_t20261229-045303-best.pth,2026-12-29T08:03:37
+MK_UNet_PP,ColonDB,ColonDB,test,in-domain,38,0.866678,0.791026,0.858925,0.778565,352,ColonDB_MK_UNet_PP_bs8_lr0.0005_e200_augTrue_run1_t20261229-045303-best.pth,2026-12-29T08:03:39
+MK_UNet_PP,ClinicDB,ClinicDB,test,in-domain,62,0.934089,0.881739,0.929081,0.873016,352,ClinicDB_MK_UNet_PP_bs8_lr0.0005_e200_augTrue_run1_t20261229-045303-best.pth,2026-12-29T09:06:53
+MK_UNet_PP,ClinicDB,ColonDB,test,unseen,38,0.576419,0.460679,0.571924,0.455164,352,ClinicDB_MK_UNet_PP_bs8_lr0.0005_e200_augTrue_run1_t20261229-045303-best.pth,2026-12-29T09:06:54

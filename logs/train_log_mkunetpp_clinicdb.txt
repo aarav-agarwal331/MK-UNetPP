@@ -1,0 +1,652 @@
+Run: ClinicDB_MK_UNet_PP_bs8_lr0.0005_e200_augTrue_run1_t20261229-045303
+Dataset: ClinicDB | Train: ./data/polyp/target/ClinicDB/train/ | Val/Test: ./data/polyp/target/ClinicDB/
+Network: MK_UNet_PP | Channels: [16, 32, 64, 96, 160]
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register count_normalization() for <class 'torch.nn.modules.batchnorm.BatchNorm2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU6'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.container.Sequential'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+[INFO] Register count_adap_avgpool() for <class 'torch.nn.modules.pooling.AdaptiveAvgPool2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.pooling.AdaptiveMaxPool2d'>.
+flops 1.348790424
+params 0.311077
+Total params: 0.31M
+2026-12-29 04:54:31.780321 Epoch [001/200], Step [0062/0062], LR: 0.000500, Loss: 1.0962
+Epoch: 1, Dataset: test, Dice: 0.3115, IoU: 0.2035
+Epoch: 1, Dataset: val, Dice: 0.2998, IoU: 0.1997
+### Best Model Saved (Dice improved from 0.0000 to 0.2998) ###
+2026-12-29 04:56:02.813310 Epoch [002/200], Step [0062/0062], LR: 0.000500, Loss: 1.0443
+Epoch: 2, Dataset: test, Dice: 0.3325, IoU: 0.2280
+Epoch: 2, Dataset: val, Dice: 0.3936, IoU: 0.2840
+### Best Model Saved (Dice improved from 0.2998 to 0.3936) ###
+2026-12-29 04:57:34.582193 Epoch [003/200], Step [0062/0062], LR: 0.000500, Loss: 1.0099
+Epoch: 3, Dataset: test, Dice: 0.5669, IoU: 0.4359
+Epoch: 3, Dataset: val, Dice: 0.5673, IoU: 0.4405
+### Best Model Saved (Dice improved from 0.3936 to 0.5673) ###
+2026-12-29 04:59:04.839620 Epoch [004/200], Step [0062/0062], LR: 0.000500, Loss: 0.9470
+Epoch: 4, Dataset: test, Dice: 0.5340, IoU: 0.3980
+Epoch: 4, Dataset: val, Dice: 0.5343, IoU: 0.4076
+2026-12-29 05:00:36.209188 Epoch [005/200], Step [0062/0062], LR: 0.000500, Loss: 0.8880
+Epoch: 5, Dataset: test, Dice: 0.6060, IoU: 0.4731
+Epoch: 5, Dataset: val, Dice: 0.5869, IoU: 0.4648
+### Best Model Saved (Dice improved from 0.5673 to 0.5869) ###
+2026-12-29 05:02:07.764447 Epoch [006/200], Step [0062/0062], LR: 0.000499, Loss: 0.8360
+Epoch: 6, Dataset: test, Dice: 0.5512, IoU: 0.4262
+Epoch: 6, Dataset: val, Dice: 0.5734, IoU: 0.4528
+2026-12-29 05:03:38.453982 Epoch [007/200], Step [0062/0062], LR: 0.000499, Loss: 0.8031
+Epoch: 7, Dataset: test, Dice: 0.6389, IoU: 0.5121
+Epoch: 7, Dataset: val, Dice: 0.6114, IoU: 0.4897
+### Best Model Saved (Dice improved from 0.5869 to 0.6114) ###
+2026-12-29 05:05:10.308823 Epoch [008/200], Step [0062/0062], LR: 0.000498, Loss: 0.7793
+Epoch: 8, Dataset: test, Dice: 0.7122, IoU: 0.6001
+Epoch: 8, Dataset: val, Dice: 0.6542, IoU: 0.5348
+### Best Model Saved (Dice improved from 0.6114 to 0.6542) ###
+2026-12-29 05:06:41.159565 Epoch [009/200], Step [0062/0062], LR: 0.000498, Loss: 0.7387
+Epoch: 9, Dataset: test, Dice: 0.6788, IoU: 0.5607
+Epoch: 9, Dataset: val, Dice: 0.6812, IoU: 0.5630
+### Best Model Saved (Dice improved from 0.6542 to 0.6812) ###
+2026-12-29 05:08:12.491037 Epoch [010/200], Step [0062/0062], LR: 0.000498, Loss: 0.7061
+Epoch: 10, Dataset: test, Dice: 0.7022, IoU: 0.5817
+Epoch: 10, Dataset: val, Dice: 0.6485, IoU: 0.5303
+2026-12-29 05:09:42.664515 Epoch [011/200], Step [0062/0062], LR: 0.000497, Loss: 0.6953
+Epoch: 11, Dataset: test, Dice: 0.7479, IoU: 0.6362
+Epoch: 11, Dataset: val, Dice: 0.6712, IoU: 0.5517
+2026-12-29 05:11:12.116725 Epoch [012/200], Step [0062/0062], LR: 0.000496, Loss: 0.6696
+Epoch: 12, Dataset: test, Dice: 0.7181, IoU: 0.5936
+Epoch: 12, Dataset: val, Dice: 0.7270, IoU: 0.6073
+### Best Model Saved (Dice improved from 0.6812 to 0.7270) ###
+2026-12-29 05:12:44.443310 Epoch [013/200], Step [0062/0062], LR: 0.000496, Loss: 0.6168
+Epoch: 13, Dataset: test, Dice: 0.7276, IoU: 0.6057
+Epoch: 13, Dataset: val, Dice: 0.6673, IoU: 0.5385
+2026-12-29 05:14:15.098406 Epoch [014/200], Step [0062/0062], LR: 0.000495, Loss: 0.6141
+Epoch: 14, Dataset: test, Dice: 0.7895, IoU: 0.6844
+Epoch: 14, Dataset: val, Dice: 0.7195, IoU: 0.6006
+2026-12-29 05:15:46.903225 Epoch [015/200], Step [0062/0062], LR: 0.000494, Loss: 0.6431
+Epoch: 15, Dataset: test, Dice: 0.7862, IoU: 0.6745
+Epoch: 15, Dataset: val, Dice: 0.7095, IoU: 0.5921
+2026-12-29 05:17:17.905869 Epoch [016/200], Step [0062/0062], LR: 0.000493, Loss: 0.5948
+Epoch: 16, Dataset: test, Dice: 0.6999, IoU: 0.5845
+Epoch: 16, Dataset: val, Dice: 0.6715, IoU: 0.5464
+2026-12-29 05:18:48.372121 Epoch [017/200], Step [0062/0062], LR: 0.000492, Loss: 0.5736
+Epoch: 17, Dataset: test, Dice: 0.7922, IoU: 0.6895
+Epoch: 17, Dataset: val, Dice: 0.7449, IoU: 0.6379
+### Best Model Saved (Dice improved from 0.7270 to 0.7449) ###
+2026-12-29 05:20:20.385398 Epoch [018/200], Step [0062/0062], LR: 0.000491, Loss: 0.5718
+Epoch: 18, Dataset: test, Dice: 0.7938, IoU: 0.6967
+Epoch: 18, Dataset: val, Dice: 0.7266, IoU: 0.6143
+2026-12-29 05:21:50.003239 Epoch [019/200], Step [0062/0062], LR: 0.000490, Loss: 0.5759
+Epoch: 19, Dataset: test, Dice: 0.7895, IoU: 0.6887
+Epoch: 19, Dataset: val, Dice: 0.7574, IoU: 0.6497
+### Best Model Saved (Dice improved from 0.7449 to 0.7574) ###
+2026-12-29 05:23:21.115209 Epoch [020/200], Step [0062/0062], LR: 0.000489, Loss: 0.5523
+Epoch: 20, Dataset: test, Dice: 0.8011, IoU: 0.7019
+Epoch: 20, Dataset: val, Dice: 0.7902, IoU: 0.6863
+### Best Model Saved (Dice improved from 0.7574 to 0.7902) ###
+2026-12-29 05:24:52.176101 Epoch [021/200], Step [0062/0062], LR: 0.000488, Loss: 0.5392
+Epoch: 21, Dataset: test, Dice: 0.8328, IoU: 0.7413
+Epoch: 21, Dataset: val, Dice: 0.7637, IoU: 0.6558
+2026-12-29 05:26:23.354429 Epoch [022/200], Step [0062/0062], LR: 0.000487, Loss: 0.5287
+Epoch: 22, Dataset: test, Dice: 0.7870, IoU: 0.6786
+Epoch: 22, Dataset: val, Dice: 0.7535, IoU: 0.6454
+2026-12-29 05:27:55.917995 Epoch [023/200], Step [0062/0062], LR: 0.000485, Loss: 0.4964
+Epoch: 23, Dataset: test, Dice: 0.8041, IoU: 0.7016
+Epoch: 23, Dataset: val, Dice: 0.7459, IoU: 0.6273
+2026-12-29 05:29:26.508234 Epoch [024/200], Step [0062/0062], LR: 0.000484, Loss: 0.4670
+Epoch: 24, Dataset: test, Dice: 0.6574, IoU: 0.5416
+Epoch: 24, Dataset: val, Dice: 0.5840, IoU: 0.4538
+2026-12-29 05:30:57.879563 Epoch [025/200], Step [0062/0062], LR: 0.000482, Loss: 0.4754
+Epoch: 25, Dataset: test, Dice: 0.8045, IoU: 0.7056
+Epoch: 25, Dataset: val, Dice: 0.7488, IoU: 0.6365
+2026-12-29 05:32:28.508788 Epoch [026/200], Step [0062/0062], LR: 0.000481, Loss: 0.4623
+Epoch: 26, Dataset: test, Dice: 0.8917, IoU: 0.8150
+Epoch: 26, Dataset: val, Dice: 0.7966, IoU: 0.7038
+### Best Model Saved (Dice improved from 0.7902 to 0.7966) ###
+2026-12-29 05:33:59.361937 Epoch [027/200], Step [0062/0062], LR: 0.000479, Loss: 0.4431
+Epoch: 27, Dataset: test, Dice: 0.8529, IoU: 0.7637
+Epoch: 27, Dataset: val, Dice: 0.7337, IoU: 0.6287
+2026-12-29 05:35:31.867916 Epoch [028/200], Step [0062/0062], LR: 0.000478, Loss: 0.4839
+Epoch: 28, Dataset: test, Dice: 0.8606, IoU: 0.7750
+Epoch: 28, Dataset: val, Dice: 0.8035, IoU: 0.7048
+### Best Model Saved (Dice improved from 0.7966 to 0.8035) ###
+2026-12-29 05:37:03.322237 Epoch [029/200], Step [0062/0062], LR: 0.000476, Loss: 0.4581
+Epoch: 29, Dataset: test, Dice: 0.8206, IoU: 0.7315
+Epoch: 29, Dataset: val, Dice: 0.7921, IoU: 0.6967
+2026-12-29 05:38:34.156262 Epoch [030/200], Step [0062/0062], LR: 0.000475, Loss: 0.4481
+Epoch: 30, Dataset: test, Dice: 0.8541, IoU: 0.7732
+Epoch: 30, Dataset: val, Dice: 0.8047, IoU: 0.7030
+### Best Model Saved (Dice improved from 0.8035 to 0.8047) ###
+2026-12-29 05:40:04.222971 Epoch [031/200], Step [0062/0062], LR: 0.000473, Loss: 0.4280
+Epoch: 31, Dataset: test, Dice: 0.8535, IoU: 0.7675
+Epoch: 31, Dataset: val, Dice: 0.7905, IoU: 0.7055
+2026-12-29 05:41:34.347818 Epoch [032/200], Step [0062/0062], LR: 0.000471, Loss: 0.4156
+Epoch: 32, Dataset: test, Dice: 0.8506, IoU: 0.7632
+Epoch: 32, Dataset: val, Dice: 0.7919, IoU: 0.6876
+2026-12-29 05:43:06.694469 Epoch [033/200], Step [0062/0062], LR: 0.000469, Loss: 0.4201
+Epoch: 33, Dataset: test, Dice: 0.8838, IoU: 0.8092
+Epoch: 33, Dataset: val, Dice: 0.8304, IoU: 0.7399
+### Best Model Saved (Dice improved from 0.8047 to 0.8304) ###
+2026-12-29 05:44:38.603776 Epoch [034/200], Step [0062/0062], LR: 0.000467, Loss: 0.4319
+Epoch: 34, Dataset: test, Dice: 0.8421, IoU: 0.7520
+Epoch: 34, Dataset: val, Dice: 0.8134, IoU: 0.7191
+2026-12-29 05:46:09.850107 Epoch [035/200], Step [0062/0062], LR: 0.000465, Loss: 0.3940
+Epoch: 35, Dataset: test, Dice: 0.8485, IoU: 0.7665
+Epoch: 35, Dataset: val, Dice: 0.7974, IoU: 0.6993
+2026-12-29 05:47:39.770805 Epoch [036/200], Step [0062/0062], LR: 0.000463, Loss: 0.3929
+Epoch: 36, Dataset: test, Dice: 0.8655, IoU: 0.7808
+Epoch: 36, Dataset: val, Dice: 0.7855, IoU: 0.6901
+2026-12-29 05:49:10.293462 Epoch [037/200], Step [0062/0062], LR: 0.000461, Loss: 0.4118
+Epoch: 37, Dataset: test, Dice: 0.8924, IoU: 0.8138
+Epoch: 37, Dataset: val, Dice: 0.8177, IoU: 0.7169
+2026-12-29 05:50:42.906550 Epoch [038/200], Step [0062/0062], LR: 0.000459, Loss: 0.3929
+Epoch: 38, Dataset: test, Dice: 0.8271, IoU: 0.7290
+Epoch: 38, Dataset: val, Dice: 0.7246, IoU: 0.6220
+2026-12-29 05:52:13.849038 Epoch [039/200], Step [0062/0062], LR: 0.000457, Loss: 0.3729
+Epoch: 39, Dataset: test, Dice: 0.8939, IoU: 0.8237
+Epoch: 39, Dataset: val, Dice: 0.8510, IoU: 0.7696
+### Best Model Saved (Dice improved from 0.8304 to 0.8510) ###
+2026-12-29 05:53:45.080390 Epoch [040/200], Step [0062/0062], LR: 0.000455, Loss: 0.3683
+Epoch: 40, Dataset: test, Dice: 0.8094, IoU: 0.7086
+Epoch: 40, Dataset: val, Dice: 0.7392, IoU: 0.6234
+2026-12-29 05:55:16.537680 Epoch [041/200], Step [0062/0062], LR: 0.000452, Loss: 0.3924
+Epoch: 41, Dataset: test, Dice: 0.8679, IoU: 0.7806
+Epoch: 41, Dataset: val, Dice: 0.7810, IoU: 0.6808
+2026-12-29 05:56:47.445904 Epoch [042/200], Step [0062/0062], LR: 0.000450, Loss: 0.3782
+Epoch: 42, Dataset: test, Dice: 0.8951, IoU: 0.8198
+Epoch: 42, Dataset: val, Dice: 0.8658, IoU: 0.7833
+### Best Model Saved (Dice improved from 0.8510 to 0.8658) ###
+2026-12-29 05:58:19.436505 Epoch [043/200], Step [0062/0062], LR: 0.000448, Loss: 0.3747
+Epoch: 43, Dataset: test, Dice: 0.9018, IoU: 0.8305
+Epoch: 43, Dataset: val, Dice: 0.8478, IoU: 0.7631
+2026-12-29 05:59:50.431191 Epoch [044/200], Step [0062/0062], LR: 0.000445, Loss: 0.3661
+Epoch: 44, Dataset: test, Dice: 0.8912, IoU: 0.8168
+Epoch: 44, Dataset: val, Dice: 0.7977, IoU: 0.7049
+2026-12-29 06:01:21.675469 Epoch [045/200], Step [0062/0062], LR: 0.000443, Loss: 0.3906
+Epoch: 45, Dataset: test, Dice: 0.8982, IoU: 0.8241
+Epoch: 45, Dataset: val, Dice: 0.8406, IoU: 0.7559
+2026-12-29 06:02:51.152381 Epoch [046/200], Step [0062/0062], LR: 0.000440, Loss: 0.3449
+Epoch: 46, Dataset: test, Dice: 0.8121, IoU: 0.7123
+Epoch: 46, Dataset: val, Dice: 0.7624, IoU: 0.6512
+2026-12-29 06:04:22.224599 Epoch [047/200], Step [0062/0062], LR: 0.000438, Loss: 0.3415
+Epoch: 47, Dataset: test, Dice: 0.8856, IoU: 0.8077
+Epoch: 47, Dataset: val, Dice: 0.8173, IoU: 0.7174
+2026-12-29 06:05:54.264324 Epoch [048/200], Step [0062/0062], LR: 0.000435, Loss: 0.3420
+Epoch: 48, Dataset: test, Dice: 0.8969, IoU: 0.8291
+Epoch: 48, Dataset: val, Dice: 0.8506, IoU: 0.7690
+2026-12-29 06:07:25.572343 Epoch [049/200], Step [0062/0062], LR: 0.000432, Loss: 0.3332
+Epoch: 49, Dataset: test, Dice: 0.8869, IoU: 0.8134
+Epoch: 49, Dataset: val, Dice: 0.8305, IoU: 0.7388
+2026-12-29 06:08:57.190469 Epoch [050/200], Step [0062/0062], LR: 0.000430, Loss: 0.3219
+Epoch: 50, Dataset: test, Dice: 0.8985, IoU: 0.8258
+Epoch: 50, Dataset: val, Dice: 0.8402, IoU: 0.7485
+2026-12-29 06:10:26.699470 Epoch [051/200], Step [0062/0062], LR: 0.000427, Loss: 0.3492
+Epoch: 51, Dataset: test, Dice: 0.8364, IoU: 0.7431
+Epoch: 51, Dataset: val, Dice: 0.7742, IoU: 0.6629
+2026-12-29 06:11:57.565785 Epoch [052/200], Step [0062/0062], LR: 0.000424, Loss: 0.3306
+Epoch: 52, Dataset: test, Dice: 0.8926, IoU: 0.8174
+Epoch: 52, Dataset: val, Dice: 0.8602, IoU: 0.7781
+2026-12-29 06:13:29.278772 Epoch [053/200], Step [0062/0062], LR: 0.000421, Loss: 0.3297
+Epoch: 53, Dataset: test, Dice: 0.8790, IoU: 0.8023
+Epoch: 53, Dataset: val, Dice: 0.8255, IoU: 0.7327
+2026-12-29 06:15:00.430673 Epoch [054/200], Step [0062/0062], LR: 0.000418, Loss: 0.3124
+Epoch: 54, Dataset: test, Dice: 0.9038, IoU: 0.8359
+Epoch: 54, Dataset: val, Dice: 0.8611, IoU: 0.7758
+2026-12-29 06:16:32.235909 Epoch [055/200], Step [0062/0062], LR: 0.000415, Loss: 0.3090
+Epoch: 55, Dataset: test, Dice: 0.9230, IoU: 0.8631
+Epoch: 55, Dataset: val, Dice: 0.8662, IoU: 0.7894
+### Best Model Saved (Dice improved from 0.8658 to 0.8662) ###
+2026-12-29 06:18:02.607143 Epoch [056/200], Step [0062/0062], LR: 0.000413, Loss: 0.3100
+Epoch: 56, Dataset: test, Dice: 0.8944, IoU: 0.8253
+Epoch: 56, Dataset: val, Dice: 0.8555, IoU: 0.7697
+2026-12-29 06:19:34.037472 Epoch [057/200], Step [0062/0062], LR: 0.000410, Loss: 0.3198
+Epoch: 57, Dataset: test, Dice: 0.8944, IoU: 0.8250
+Epoch: 57, Dataset: val, Dice: 0.8397, IoU: 0.7499
+2026-12-29 06:21:05.500705 Epoch [058/200], Step [0062/0062], LR: 0.000406, Loss: 0.3175
+Epoch: 58, Dataset: test, Dice: 0.9103, IoU: 0.8420
+Epoch: 58, Dataset: val, Dice: 0.8572, IoU: 0.7744
+2026-12-29 06:22:35.722623 Epoch [059/200], Step [0062/0062], LR: 0.000403, Loss: 0.3161
+Epoch: 59, Dataset: test, Dice: 0.8782, IoU: 0.7996
+Epoch: 59, Dataset: val, Dice: 0.8466, IoU: 0.7510
+2026-12-29 06:24:07.687928 Epoch [060/200], Step [0062/0062], LR: 0.000400, Loss: 0.3012
+Epoch: 60, Dataset: test, Dice: 0.9213, IoU: 0.8617
+Epoch: 60, Dataset: val, Dice: 0.8571, IoU: 0.7803
+2026-12-29 06:25:37.094902 Epoch [061/200], Step [0062/0062], LR: 0.000397, Loss: 0.2962
+Epoch: 61, Dataset: test, Dice: 0.9109, IoU: 0.8447
+Epoch: 61, Dataset: val, Dice: 0.8736, IoU: 0.7986
+### Best Model Saved (Dice improved from 0.8662 to 0.8736) ###
+2026-12-29 06:27:09.372619 Epoch [062/200], Step [0062/0062], LR: 0.000394, Loss: 0.3009
+Epoch: 62, Dataset: test, Dice: 0.9162, IoU: 0.8520
+Epoch: 62, Dataset: val, Dice: 0.8779, IoU: 0.8022
+### Best Model Saved (Dice improved from 0.8736 to 0.8779) ###
+2026-12-29 06:28:40.106237 Epoch [063/200], Step [0062/0062], LR: 0.000391, Loss: 0.2834
+Epoch: 63, Dataset: test, Dice: 0.9065, IoU: 0.8430
+Epoch: 63, Dataset: val, Dice: 0.8589, IoU: 0.7790
+2026-12-29 06:30:10.034260 Epoch [064/200], Step [0062/0062], LR: 0.000387, Loss: 0.3626
+Epoch: 64, Dataset: test, Dice: 0.9090, IoU: 0.8408
+Epoch: 64, Dataset: val, Dice: 0.8631, IoU: 0.7831
+2026-12-29 06:31:41.209154 Epoch [065/200], Step [0062/0062], LR: 0.000384, Loss: 0.3029
+Epoch: 65, Dataset: test, Dice: 0.9122, IoU: 0.8474
+Epoch: 65, Dataset: val, Dice: 0.8588, IoU: 0.7811
+2026-12-29 06:33:12.311426 Epoch [066/200], Step [0062/0062], LR: 0.000381, Loss: 0.2729
+Epoch: 66, Dataset: test, Dice: 0.9194, IoU: 0.8569
+Epoch: 66, Dataset: val, Dice: 0.8706, IoU: 0.7973
+2026-12-29 06:34:44.795823 Epoch [067/200], Step [0062/0062], LR: 0.000378, Loss: 0.2850
+Epoch: 67, Dataset: test, Dice: 0.9105, IoU: 0.8448
+Epoch: 67, Dataset: val, Dice: 0.8744, IoU: 0.7998
+2026-12-29 06:36:15.555885 Epoch [068/200], Step [0062/0062], LR: 0.000374, Loss: 0.2712
+Epoch: 68, Dataset: test, Dice: 0.9106, IoU: 0.8446
+Epoch: 68, Dataset: val, Dice: 0.8480, IoU: 0.7635
+2026-12-29 06:37:45.263419 Epoch [069/200], Step [0062/0062], LR: 0.000371, Loss: 0.2614
+Epoch: 69, Dataset: test, Dice: 0.9085, IoU: 0.8434
+Epoch: 69, Dataset: val, Dice: 0.8746, IoU: 0.8017
+2026-12-29 06:39:16.701174 Epoch [070/200], Step [0062/0062], LR: 0.000367, Loss: 0.2723
+Epoch: 70, Dataset: test, Dice: 0.9133, IoU: 0.8484
+Epoch: 70, Dataset: val, Dice: 0.8491, IoU: 0.7690
+2026-12-29 06:40:46.842510 Epoch [071/200], Step [0062/0062], LR: 0.000364, Loss: 0.2577
+Epoch: 71, Dataset: test, Dice: 0.9273, IoU: 0.8693
+Epoch: 71, Dataset: val, Dice: 0.8710, IoU: 0.8012
+2026-12-29 06:42:18.495637 Epoch [072/200], Step [0062/0062], LR: 0.000360, Loss: 0.2698
+Epoch: 72, Dataset: test, Dice: 0.9207, IoU: 0.8588
+Epoch: 72, Dataset: val, Dice: 0.8540, IoU: 0.7745
+2026-12-29 06:43:48.351856 Epoch [073/200], Step [0062/0062], LR: 0.000357, Loss: 0.2673
+Epoch: 73, Dataset: test, Dice: 0.9165, IoU: 0.8530
+Epoch: 73, Dataset: val, Dice: 0.8713, IoU: 0.7948
+2026-12-29 06:45:19.587565 Epoch [074/200], Step [0062/0062], LR: 0.000353, Loss: 0.2706
+Epoch: 74, Dataset: test, Dice: 0.9244, IoU: 0.8663
+Epoch: 74, Dataset: val, Dice: 0.8770, IoU: 0.8071
+2026-12-29 06:46:51.789768 Epoch [075/200], Step [0062/0062], LR: 0.000350, Loss: 0.2556
+Epoch: 75, Dataset: test, Dice: 0.9207, IoU: 0.8599
+Epoch: 75, Dataset: val, Dice: 0.8838, IoU: 0.8133
+### Best Model Saved (Dice improved from 0.8779 to 0.8838) ###
+2026-12-29 06:48:22.745052 Epoch [076/200], Step [0062/0062], LR: 0.000346, Loss: 0.2904
+Epoch: 76, Dataset: test, Dice: 0.9047, IoU: 0.8369
+Epoch: 76, Dataset: val, Dice: 0.8666, IoU: 0.7908
+2026-12-29 06:49:52.783854 Epoch [077/200], Step [0062/0062], LR: 0.000342, Loss: 0.2701
+Epoch: 77, Dataset: test, Dice: 0.9218, IoU: 0.8626
+Epoch: 77, Dataset: val, Dice: 0.8808, IoU: 0.8115
+2026-12-29 06:51:23.381536 Epoch [078/200], Step [0062/0062], LR: 0.000339, Loss: 0.2595
+Epoch: 78, Dataset: test, Dice: 0.9173, IoU: 0.8587
+Epoch: 78, Dataset: val, Dice: 0.8604, IoU: 0.7847
+2026-12-29 06:52:54.877846 Epoch [079/200], Step [0062/0062], LR: 0.000335, Loss: 0.2557
+Epoch: 79, Dataset: test, Dice: 0.9326, IoU: 0.8768
+Epoch: 79, Dataset: val, Dice: 0.8582, IoU: 0.7778
+2026-12-29 06:54:25.120842 Epoch [080/200], Step [0062/0062], LR: 0.000331, Loss: 0.2419
+Epoch: 80, Dataset: test, Dice: 0.9212, IoU: 0.8612
+Epoch: 80, Dataset: val, Dice: 0.8699, IoU: 0.7977
+2026-12-29 06:55:56.511555 Epoch [081/200], Step [0062/0062], LR: 0.000328, Loss: 0.2710
+Epoch: 81, Dataset: test, Dice: 0.9079, IoU: 0.8435
+Epoch: 81, Dataset: val, Dice: 0.8684, IoU: 0.7892
+2026-12-29 06:57:28.261669 Epoch [082/200], Step [0062/0062], LR: 0.000324, Loss: 0.2447
+Epoch: 82, Dataset: test, Dice: 0.9185, IoU: 0.8603
+Epoch: 82, Dataset: val, Dice: 0.8750, IoU: 0.8049
+2026-12-29 06:58:59.033371 Epoch [083/200], Step [0062/0062], LR: 0.000320, Loss: 0.2537
+Epoch: 83, Dataset: test, Dice: 0.9241, IoU: 0.8646
+Epoch: 83, Dataset: val, Dice: 0.8826, IoU: 0.8086
+2026-12-29 07:00:30.105717 Epoch [084/200], Step [0062/0062], LR: 0.000316, Loss: 0.2673
+Epoch: 84, Dataset: test, Dice: 0.9224, IoU: 0.8605
+Epoch: 84, Dataset: val, Dice: 0.8652, IoU: 0.7898
+2026-12-29 07:02:01.117291 Epoch [085/200], Step [0062/0062], LR: 0.000313, Loss: 0.2427
+Epoch: 85, Dataset: test, Dice: 0.9152, IoU: 0.8507
+Epoch: 85, Dataset: val, Dice: 0.8821, IoU: 0.8112
+2026-12-29 07:03:32.096122 Epoch [086/200], Step [0062/0062], LR: 0.000309, Loss: 0.2423
+Epoch: 86, Dataset: test, Dice: 0.9077, IoU: 0.8427
+Epoch: 86, Dataset: val, Dice: 0.8531, IoU: 0.7717
+2026-12-29 07:05:03.573439 Epoch [087/200], Step [0062/0062], LR: 0.000305, Loss: 0.2500
+Epoch: 87, Dataset: test, Dice: 0.9227, IoU: 0.8657
+Epoch: 87, Dataset: val, Dice: 0.8725, IoU: 0.7978
+2026-12-29 07:06:34.824335 Epoch [088/200], Step [0062/0062], LR: 0.000301, Loss: 0.2321
+Epoch: 88, Dataset: test, Dice: 0.9305, IoU: 0.8754
+Epoch: 88, Dataset: val, Dice: 0.8744, IoU: 0.8032
+2026-12-29 07:08:06.873369 Epoch [089/200], Step [0062/0062], LR: 0.000297, Loss: 0.2448
+Epoch: 89, Dataset: test, Dice: 0.9290, IoU: 0.8719
+Epoch: 89, Dataset: val, Dice: 0.8787, IoU: 0.8093
+2026-12-29 07:09:37.329149 Epoch [090/200], Step [0062/0062], LR: 0.000293, Loss: 0.2429
+Epoch: 90, Dataset: test, Dice: 0.8805, IoU: 0.8060
+Epoch: 90, Dataset: val, Dice: 0.8308, IoU: 0.7400
+2026-12-29 07:11:07.394676 Epoch [091/200], Step [0062/0062], LR: 0.000290, Loss: 0.2411
+Epoch: 91, Dataset: test, Dice: 0.9165, IoU: 0.8543
+Epoch: 91, Dataset: val, Dice: 0.8763, IoU: 0.8012
+2026-12-29 07:12:39.645019 Epoch [092/200], Step [0062/0062], LR: 0.000286, Loss: 0.2359
+Epoch: 92, Dataset: test, Dice: 0.9310, IoU: 0.8756
+Epoch: 92, Dataset: val, Dice: 0.8690, IoU: 0.7942
+2026-12-29 07:14:10.103542 Epoch [093/200], Step [0062/0062], LR: 0.000282, Loss: 0.2235
+Epoch: 93, Dataset: test, Dice: 0.9414, IoU: 0.8910
+Epoch: 93, Dataset: val, Dice: 0.8816, IoU: 0.8124
+2026-12-29 07:15:40.863858 Epoch [094/200], Step [0062/0062], LR: 0.000278, Loss: 0.2290
+Epoch: 94, Dataset: test, Dice: 0.8929, IoU: 0.8259
+Epoch: 94, Dataset: val, Dice: 0.8371, IoU: 0.7643
+2026-12-29 07:17:12.321320 Epoch [095/200], Step [0062/0062], LR: 0.000274, Loss: 0.2229
+Epoch: 95, Dataset: test, Dice: 0.9145, IoU: 0.8550
+Epoch: 95, Dataset: val, Dice: 0.8516, IoU: 0.7730
+2026-12-29 07:18:42.290456 Epoch [096/200], Step [0062/0062], LR: 0.000270, Loss: 0.2864
+Epoch: 96, Dataset: test, Dice: 0.9190, IoU: 0.8576
+Epoch: 96, Dataset: val, Dice: 0.8729, IoU: 0.8014
+2026-12-29 07:20:13.820070 Epoch [097/200], Step [0062/0062], LR: 0.000266, Loss: 0.2286
+Epoch: 97, Dataset: test, Dice: 0.9254, IoU: 0.8663
+Epoch: 97, Dataset: val, Dice: 0.8610, IoU: 0.7861
+2026-12-29 07:21:43.712943 Epoch [098/200], Step [0062/0062], LR: 0.000262, Loss: 0.2497
+Epoch: 98, Dataset: test, Dice: 0.9032, IoU: 0.8422
+Epoch: 98, Dataset: val, Dice: 0.8566, IoU: 0.7791
+2026-12-29 07:23:14.974880 Epoch [099/200], Step [0062/0062], LR: 0.000258, Loss: 0.2522
+Epoch: 99, Dataset: test, Dice: 0.9244, IoU: 0.8690
+Epoch: 99, Dataset: val, Dice: 0.8741, IoU: 0.8030
+2026-12-29 07:24:45.177483 Epoch [100/200], Step [0062/0062], LR: 0.000254, Loss: 0.2299
+Epoch: 100, Dataset: test, Dice: 0.9293, IoU: 0.8728
+Epoch: 100, Dataset: val, Dice: 0.8894, IoU: 0.8223
+### Best Model Saved (Dice improved from 0.8838 to 0.8894) ###
+2026-12-29 07:26:16.998243 Epoch [101/200], Step [0062/0062], LR: 0.000250, Loss: 0.2298
+Epoch: 101, Dataset: test, Dice: 0.9351, IoU: 0.8822
+Epoch: 101, Dataset: val, Dice: 0.8925, IoU: 0.8253
+### Best Model Saved (Dice improved from 0.8894 to 0.8925) ###
+2026-12-29 07:27:48.343600 Epoch [102/200], Step [0062/0062], LR: 0.000247, Loss: 0.2189
+Epoch: 102, Dataset: test, Dice: 0.9294, IoU: 0.8744
+Epoch: 102, Dataset: val, Dice: 0.8960, IoU: 0.8308
+### Best Model Saved (Dice improved from 0.8925 to 0.8960) ###
+2026-12-29 07:29:18.964816 Epoch [103/200], Step [0062/0062], LR: 0.000243, Loss: 0.2218
+Epoch: 103, Dataset: test, Dice: 0.9237, IoU: 0.8657
+Epoch: 103, Dataset: val, Dice: 0.8799, IoU: 0.8119
+2026-12-29 07:30:50.842102 Epoch [104/200], Step [0062/0062], LR: 0.000239, Loss: 0.2197
+Epoch: 104, Dataset: test, Dice: 0.9323, IoU: 0.8778
+Epoch: 104, Dataset: val, Dice: 0.8866, IoU: 0.8219
+2026-12-29 07:32:21.952489 Epoch [105/200], Step [0062/0062], LR: 0.000235, Loss: 0.2228
+Epoch: 105, Dataset: test, Dice: 0.9331, IoU: 0.8789
+Epoch: 105, Dataset: val, Dice: 0.8864, IoU: 0.8194
+2026-12-29 07:33:53.572859 Epoch [106/200], Step [0062/0062], LR: 0.000231, Loss: 0.2128
+Epoch: 106, Dataset: test, Dice: 0.9383, IoU: 0.8869
+Epoch: 106, Dataset: val, Dice: 0.8832, IoU: 0.8163
+2026-12-29 07:35:23.871110 Epoch [107/200], Step [0062/0062], LR: 0.000227, Loss: 0.2196
+Epoch: 107, Dataset: test, Dice: 0.9260, IoU: 0.8688
+Epoch: 107, Dataset: val, Dice: 0.8889, IoU: 0.8264
+2026-12-29 07:36:54.288045 Epoch [108/200], Step [0062/0062], LR: 0.000223, Loss: 0.2151
+Epoch: 108, Dataset: test, Dice: 0.9365, IoU: 0.8834
+Epoch: 108, Dataset: val, Dice: 0.8841, IoU: 0.8154
+2026-12-29 07:38:27.001343 Epoch [109/200], Step [0062/0062], LR: 0.000219, Loss: 0.2032
+Epoch: 109, Dataset: test, Dice: 0.9310, IoU: 0.8759
+Epoch: 109, Dataset: val, Dice: 0.8896, IoU: 0.8225
+2026-12-29 07:39:56.849073 Epoch [110/200], Step [0062/0062], LR: 0.000215, Loss: 0.2172
+Epoch: 110, Dataset: test, Dice: 0.9333, IoU: 0.8787
+Epoch: 110, Dataset: val, Dice: 0.8770, IoU: 0.8080
+2026-12-29 07:41:27.811482 Epoch [111/200], Step [0062/0062], LR: 0.000211, Loss: 0.2162
+Epoch: 111, Dataset: test, Dice: 0.9361, IoU: 0.8846
+Epoch: 111, Dataset: val, Dice: 0.8916, IoU: 0.8245
+2026-12-29 07:42:58.198783 Epoch [112/200], Step [0062/0062], LR: 0.000208, Loss: 0.2331
+Epoch: 112, Dataset: test, Dice: 0.9257, IoU: 0.8667
+Epoch: 112, Dataset: val, Dice: 0.8681, IoU: 0.7962
+2026-12-29 07:44:28.485931 Epoch [113/200], Step [0062/0062], LR: 0.000204, Loss: 0.2148
+Epoch: 113, Dataset: test, Dice: 0.9367, IoU: 0.8862
+Epoch: 113, Dataset: val, Dice: 0.8777, IoU: 0.8114
+2026-12-29 07:45:59.933394 Epoch [114/200], Step [0062/0062], LR: 0.000200, Loss: 0.2817
+Epoch: 114, Dataset: test, Dice: 0.9364, IoU: 0.8839
+Epoch: 114, Dataset: val, Dice: 0.8836, IoU: 0.8152
+2026-12-29 07:47:30.611379 Epoch [115/200], Step [0062/0062], LR: 0.000196, Loss: 0.2160
+Epoch: 115, Dataset: test, Dice: 0.9226, IoU: 0.8645
+Epoch: 115, Dataset: val, Dice: 0.8532, IoU: 0.7810
+2026-12-29 07:49:02.290308 Epoch [116/200], Step [0062/0062], LR: 0.000192, Loss: 0.2132
+Epoch: 116, Dataset: test, Dice: 0.9320, IoU: 0.8783
+Epoch: 116, Dataset: val, Dice: 0.8941, IoU: 0.8275
+2026-12-29 07:50:32.813713 Epoch [117/200], Step [0062/0062], LR: 0.000188, Loss: 0.2072
+Epoch: 117, Dataset: test, Dice: 0.9340, IoU: 0.8815
+Epoch: 117, Dataset: val, Dice: 0.8787, IoU: 0.8124
+2026-12-29 07:52:03.546038 Epoch [118/200], Step [0062/0062], LR: 0.000185, Loss: 0.2033
+Epoch: 118, Dataset: test, Dice: 0.9423, IoU: 0.8935
+Epoch: 118, Dataset: val, Dice: 0.8784, IoU: 0.8113
+2026-12-29 07:53:35.422310 Epoch [119/200], Step [0062/0062], LR: 0.000181, Loss: 0.2102
+Epoch: 119, Dataset: test, Dice: 0.9336, IoU: 0.8800
+Epoch: 119, Dataset: val, Dice: 0.8984, IoU: 0.8371
+### Best Model Saved (Dice improved from 0.8960 to 0.8984) ###
+2026-12-29 07:55:06.164331 Epoch [120/200], Step [0062/0062], LR: 0.000177, Loss: 0.2041
+Epoch: 120, Dataset: test, Dice: 0.9336, IoU: 0.8803
+Epoch: 120, Dataset: val, Dice: 0.8911, IoU: 0.8266
+2026-12-29 07:56:37.054564 Epoch [121/200], Step [0062/0062], LR: 0.000173, Loss: 0.2015
+Epoch: 121, Dataset: test, Dice: 0.9366, IoU: 0.8841
+Epoch: 121, Dataset: val, Dice: 0.8717, IoU: 0.8000
+2026-12-29 07:58:06.388511 Epoch [122/200], Step [0062/0062], LR: 0.000170, Loss: 0.2052
+Epoch: 122, Dataset: test, Dice: 0.9351, IoU: 0.8829
+Epoch: 122, Dataset: val, Dice: 0.8927, IoU: 0.8284
+2026-12-29 07:59:38.420509 Epoch [123/200], Step [0062/0062], LR: 0.000166, Loss: 0.2075
+Epoch: 123, Dataset: test, Dice: 0.9299, IoU: 0.8761
+Epoch: 123, Dataset: val, Dice: 0.8832, IoU: 0.8150
+2026-12-29 08:01:09.448283 Epoch [124/200], Step [0062/0062], LR: 0.000162, Loss: 0.2119
+Epoch: 124, Dataset: test, Dice: 0.8918, IoU: 0.8236
+Epoch: 124, Dataset: val, Dice: 0.8792, IoU: 0.8054
+2026-12-29 08:02:39.884724 Epoch [125/200], Step [0062/0062], LR: 0.000159, Loss: 0.2027
+Epoch: 125, Dataset: test, Dice: 0.9225, IoU: 0.8655
+Epoch: 125, Dataset: val, Dice: 0.8822, IoU: 0.8132
+2026-12-29 08:03:53.923058 Epoch [126/200], Step [0062/0062], LR: 0.000155, Loss: 0.2001
+Epoch: 126, Dataset: test, Dice: 0.9271, IoU: 0.8710
+Epoch: 126, Dataset: val, Dice: 0.8771, IoU: 0.8091
+2026-12-29 08:04:44.747008 Epoch [127/200], Step [0062/0062], LR: 0.000151, Loss: 0.2080
+Epoch: 127, Dataset: test, Dice: 0.9396, IoU: 0.8896
+Epoch: 127, Dataset: val, Dice: 0.8850, IoU: 0.8193
+2026-12-29 08:05:35.493737 Epoch [128/200], Step [0062/0062], LR: 0.000148, Loss: 0.2084
+Epoch: 128, Dataset: test, Dice: 0.9364, IoU: 0.8850
+Epoch: 128, Dataset: val, Dice: 0.8810, IoU: 0.8130
+2026-12-29 08:06:26.183100 Epoch [129/200], Step [0062/0062], LR: 0.000144, Loss: 0.1965
+Epoch: 129, Dataset: test, Dice: 0.9354, IoU: 0.8831
+Epoch: 129, Dataset: val, Dice: 0.8903, IoU: 0.8240
+2026-12-29 08:07:17.001720 Epoch [130/200], Step [0062/0062], LR: 0.000141, Loss: 0.1996
+Epoch: 130, Dataset: test, Dice: 0.9357, IoU: 0.8826
+Epoch: 130, Dataset: val, Dice: 0.8909, IoU: 0.8234
+2026-12-29 08:08:07.770331 Epoch [131/200], Step [0062/0062], LR: 0.000137, Loss: 0.1879
+Epoch: 131, Dataset: test, Dice: 0.9356, IoU: 0.8833
+Epoch: 131, Dataset: val, Dice: 0.8927, IoU: 0.8269
+2026-12-29 08:08:58.710315 Epoch [132/200], Step [0062/0062], LR: 0.000134, Loss: 0.1994
+Epoch: 132, Dataset: test, Dice: 0.9356, IoU: 0.8834
+Epoch: 132, Dataset: val, Dice: 0.8734, IoU: 0.8083
+2026-12-29 08:09:50.223773 Epoch [133/200], Step [0062/0062], LR: 0.000130, Loss: 0.1965
+Epoch: 133, Dataset: test, Dice: 0.9304, IoU: 0.8769
+Epoch: 133, Dataset: val, Dice: 0.8846, IoU: 0.8207
+2026-12-29 08:10:41.418357 Epoch [134/200], Step [0062/0062], LR: 0.000127, Loss: 0.1888
+Epoch: 134, Dataset: test, Dice: 0.9341, IoU: 0.8817
+Epoch: 134, Dataset: val, Dice: 0.8835, IoU: 0.8210
+2026-12-29 08:11:32.235782 Epoch [135/200], Step [0062/0062], LR: 0.000123, Loss: 0.2009
+Epoch: 135, Dataset: test, Dice: 0.9418, IoU: 0.8927
+Epoch: 135, Dataset: val, Dice: 0.8906, IoU: 0.8294
+2026-12-29 08:12:22.750745 Epoch [136/200], Step [0062/0062], LR: 0.000120, Loss: 0.1924
+Epoch: 136, Dataset: test, Dice: 0.9397, IoU: 0.8897
+Epoch: 136, Dataset: val, Dice: 0.8959, IoU: 0.8313
+2026-12-29 08:13:13.942632 Epoch [137/200], Step [0062/0062], LR: 0.000117, Loss: 0.1857
+Epoch: 137, Dataset: test, Dice: 0.9330, IoU: 0.8793
+Epoch: 137, Dataset: val, Dice: 0.8797, IoU: 0.8178
+2026-12-29 08:14:05.212182 Epoch [138/200], Step [0062/0062], LR: 0.000114, Loss: 0.1992
+Epoch: 138, Dataset: test, Dice: 0.9427, IoU: 0.8943
+Epoch: 138, Dataset: val, Dice: 0.8938, IoU: 0.8309
+2026-12-29 08:14:55.779139 Epoch [139/200], Step [0062/0062], LR: 0.000110, Loss: 0.1922
+Epoch: 139, Dataset: test, Dice: 0.9374, IoU: 0.8862
+Epoch: 139, Dataset: val, Dice: 0.8979, IoU: 0.8337
+2026-12-29 08:15:46.592870 Epoch [140/200], Step [0062/0062], LR: 0.000107, Loss: 0.1925
+Epoch: 140, Dataset: test, Dice: 0.9347, IoU: 0.8825
+Epoch: 140, Dataset: val, Dice: 0.8899, IoU: 0.8267
+2026-12-29 08:16:37.291703 Epoch [141/200], Step [0062/0062], LR: 0.000104, Loss: 0.1862
+Epoch: 141, Dataset: test, Dice: 0.9388, IoU: 0.8882
+Epoch: 141, Dataset: val, Dice: 0.8812, IoU: 0.8181
+2026-12-29 08:17:28.756258 Epoch [142/200], Step [0062/0062], LR: 0.000101, Loss: 0.1915
+Epoch: 142, Dataset: test, Dice: 0.9374, IoU: 0.8857
+Epoch: 142, Dataset: val, Dice: 0.8868, IoU: 0.8231
+2026-12-29 08:18:20.401305 Epoch [143/200], Step [0062/0062], LR: 0.000098, Loss: 0.1881
+Epoch: 143, Dataset: test, Dice: 0.9354, IoU: 0.8826
+Epoch: 143, Dataset: val, Dice: 0.8833, IoU: 0.8190
+2026-12-29 08:19:11.111143 Epoch [144/200], Step [0062/0062], LR: 0.000095, Loss: 0.1899
+Epoch: 144, Dataset: test, Dice: 0.9337, IoU: 0.8816
+Epoch: 144, Dataset: val, Dice: 0.8856, IoU: 0.8232
+2026-12-29 08:20:01.896845 Epoch [145/200], Step [0062/0062], LR: 0.000091, Loss: 0.1799
+Epoch: 145, Dataset: test, Dice: 0.9279, IoU: 0.8739
+Epoch: 145, Dataset: val, Dice: 0.8958, IoU: 0.8326
+2026-12-29 08:20:52.843411 Epoch [146/200], Step [0062/0062], LR: 0.000088, Loss: 0.1867
+Epoch: 146, Dataset: test, Dice: 0.9380, IoU: 0.8868
+Epoch: 146, Dataset: val, Dice: 0.8869, IoU: 0.8244
+2026-12-29 08:21:43.740755 Epoch [147/200], Step [0062/0062], LR: 0.000086, Loss: 0.1832
+Epoch: 147, Dataset: test, Dice: 0.9302, IoU: 0.8748
+Epoch: 147, Dataset: val, Dice: 0.8825, IoU: 0.8149
+2026-12-29 08:22:34.668399 Epoch [148/200], Step [0062/0062], LR: 0.000083, Loss: 0.1849
+Epoch: 148, Dataset: test, Dice: 0.9374, IoU: 0.8855
+Epoch: 148, Dataset: val, Dice: 0.8866, IoU: 0.8186
+2026-12-29 08:23:26.137413 Epoch [149/200], Step [0062/0062], LR: 0.000080, Loss: 0.1876
+Epoch: 149, Dataset: test, Dice: 0.9367, IoU: 0.8844
+Epoch: 149, Dataset: val, Dice: 0.8843, IoU: 0.8187
+2026-12-29 08:24:17.304136 Epoch [150/200], Step [0062/0062], LR: 0.000077, Loss: 0.1918
+Epoch: 150, Dataset: test, Dice: 0.9403, IoU: 0.8914
+Epoch: 150, Dataset: val, Dice: 0.8844, IoU: 0.8223
+2026-12-29 08:25:07.979667 Epoch [151/200], Step [0062/0062], LR: 0.000074, Loss: 0.1908
+Epoch: 151, Dataset: test, Dice: 0.9345, IoU: 0.8814
+Epoch: 151, Dataset: val, Dice: 0.8863, IoU: 0.8260
+2026-12-29 08:25:58.507032 Epoch [152/200], Step [0062/0062], LR: 0.000071, Loss: 0.1869
+Epoch: 152, Dataset: test, Dice: 0.9355, IoU: 0.8827
+Epoch: 152, Dataset: val, Dice: 0.8918, IoU: 0.8271
+2026-12-29 08:26:49.140082 Epoch [153/200], Step [0062/0062], LR: 0.000069, Loss: 0.1871
+Epoch: 153, Dataset: test, Dice: 0.9381, IoU: 0.8873
+Epoch: 153, Dataset: val, Dice: 0.8915, IoU: 0.8318
+2026-12-29 08:27:39.792022 Epoch [154/200], Step [0062/0062], LR: 0.000066, Loss: 0.1818
+Epoch: 154, Dataset: test, Dice: 0.9359, IoU: 0.8845
+Epoch: 154, Dataset: val, Dice: 0.8949, IoU: 0.8334
+2026-12-29 08:28:30.580673 Epoch [155/200], Step [0062/0062], LR: 0.000063, Loss: 0.2497
+Epoch: 155, Dataset: test, Dice: 0.9340, IoU: 0.8819
+Epoch: 155, Dataset: val, Dice: 0.8941, IoU: 0.8333
+2026-12-29 08:29:21.308608 Epoch [156/200], Step [0062/0062], LR: 0.000061, Loss: 0.1874
+Epoch: 156, Dataset: test, Dice: 0.9392, IoU: 0.8890
+Epoch: 156, Dataset: val, Dice: 0.8862, IoU: 0.8234
+2026-12-29 08:30:12.450547 Epoch [157/200], Step [0062/0062], LR: 0.000058, Loss: 0.1917
+Epoch: 157, Dataset: test, Dice: 0.9278, IoU: 0.8724
+Epoch: 157, Dataset: val, Dice: 0.8874, IoU: 0.8224
+2026-12-29 08:31:04.017687 Epoch [158/200], Step [0062/0062], LR: 0.000056, Loss: 0.1915
+Epoch: 158, Dataset: test, Dice: 0.8210, IoU: 0.7298
+Epoch: 158, Dataset: val, Dice: 0.7661, IoU: 0.6662
+2026-12-29 08:31:54.844385 Epoch [159/200], Step [0062/0062], LR: 0.000053, Loss: 0.1799
+Epoch: 159, Dataset: test, Dice: 0.9281, IoU: 0.8719
+Epoch: 159, Dataset: val, Dice: 0.8918, IoU: 0.8280
+2026-12-29 08:32:45.875640 Epoch [160/200], Step [0062/0062], LR: 0.000051, Loss: 0.1831
+Epoch: 160, Dataset: test, Dice: 0.9385, IoU: 0.8879
+Epoch: 160, Dataset: val, Dice: 0.8943, IoU: 0.8333
+2026-12-29 08:33:36.676227 Epoch [161/200], Step [0062/0062], LR: 0.000049, Loss: 0.1783
+Epoch: 161, Dataset: test, Dice: 0.9407, IoU: 0.8913
+Epoch: 161, Dataset: val, Dice: 0.8943, IoU: 0.8333
+2026-12-29 08:34:27.384652 Epoch [162/200], Step [0062/0062], LR: 0.000046, Loss: 0.1791
+Epoch: 162, Dataset: test, Dice: 0.9354, IoU: 0.8839
+Epoch: 162, Dataset: val, Dice: 0.8963, IoU: 0.8339
+2026-12-29 08:35:18.023003 Epoch [163/200], Step [0062/0062], LR: 0.000044, Loss: 0.1765
+Epoch: 163, Dataset: test, Dice: 0.9405, IoU: 0.8910
+Epoch: 163, Dataset: val, Dice: 0.8914, IoU: 0.8294
+2026-12-29 08:36:09.257248 Epoch [164/200], Step [0062/0062], LR: 0.000042, Loss: 0.1837
+Epoch: 164, Dataset: test, Dice: 0.9399, IoU: 0.8906
+Epoch: 164, Dataset: val, Dice: 0.8956, IoU: 0.8335
+2026-12-29 08:37:00.744348 Epoch [165/200], Step [0062/0062], LR: 0.000040, Loss: 0.1828
+Epoch: 165, Dataset: test, Dice: 0.9387, IoU: 0.8890
+Epoch: 165, Dataset: val, Dice: 0.8904, IoU: 0.8296
+2026-12-29 08:37:51.399865 Epoch [166/200], Step [0062/0062], LR: 0.000038, Loss: 0.1914
+Epoch: 166, Dataset: test, Dice: 0.9366, IoU: 0.8871
+Epoch: 166, Dataset: val, Dice: 0.8959, IoU: 0.8338
+2026-12-29 08:38:42.737748 Epoch [167/200], Step [0062/0062], LR: 0.000036, Loss: 0.1770
+Epoch: 167, Dataset: test, Dice: 0.9429, IoU: 0.8948
+Epoch: 167, Dataset: val, Dice: 0.8902, IoU: 0.8271
+2026-12-29 08:39:33.615562 Epoch [168/200], Step [0062/0062], LR: 0.000034, Loss: 0.1753
+Epoch: 168, Dataset: test, Dice: 0.9367, IoU: 0.8864
+Epoch: 168, Dataset: val, Dice: 0.8959, IoU: 0.8341
+2026-12-29 08:40:24.417056 Epoch [169/200], Step [0062/0062], LR: 0.000032, Loss: 0.1915
+Epoch: 169, Dataset: test, Dice: 0.9384, IoU: 0.8880
+Epoch: 169, Dataset: val, Dice: 0.8945, IoU: 0.8344
+2026-12-29 08:41:15.017238 Epoch [170/200], Step [0062/0062], LR: 0.000030, Loss: 0.1721
+Epoch: 170, Dataset: test, Dice: 0.9394, IoU: 0.8892
+Epoch: 170, Dataset: val, Dice: 0.8991, IoU: 0.8382
+### Best Model Saved (Dice improved from 0.8984 to 0.8991) ###
+2026-12-29 08:42:05.913461 Epoch [171/200], Step [0062/0062], LR: 0.000028, Loss: 0.1746
+Epoch: 171, Dataset: test, Dice: 0.9336, IoU: 0.8814
+Epoch: 171, Dataset: val, Dice: 0.8928, IoU: 0.8307
+2026-12-29 08:42:57.026227 Epoch [172/200], Step [0062/0062], LR: 0.000026, Loss: 0.1768
+Epoch: 172, Dataset: test, Dice: 0.9368, IoU: 0.8861
+Epoch: 172, Dataset: val, Dice: 0.8952, IoU: 0.8306
+2026-12-29 08:43:48.559181 Epoch [173/200], Step [0062/0062], LR: 0.000025, Loss: 0.1800
+Epoch: 173, Dataset: test, Dice: 0.9361, IoU: 0.8852
+Epoch: 173, Dataset: val, Dice: 0.8962, IoU: 0.8370
+2026-12-29 08:44:39.164455 Epoch [174/200], Step [0062/0062], LR: 0.000023, Loss: 0.1780
+Epoch: 174, Dataset: test, Dice: 0.9353, IoU: 0.8844
+Epoch: 174, Dataset: val, Dice: 0.8976, IoU: 0.8354
+2026-12-29 08:45:29.747357 Epoch [175/200], Step [0062/0062], LR: 0.000022, Loss: 0.1780
+Epoch: 175, Dataset: test, Dice: 0.9388, IoU: 0.8890
+Epoch: 175, Dataset: val, Dice: 0.8921, IoU: 0.8310
+2026-12-29 08:46:20.406455 Epoch [176/200], Step [0062/0062], LR: 0.000020, Loss: 0.1979
+Epoch: 176, Dataset: test, Dice: 0.9409, IoU: 0.8908
+Epoch: 176, Dataset: val, Dice: 0.8928, IoU: 0.8316
+2026-12-29 08:47:11.125222 Epoch [177/200], Step [0062/0062], LR: 0.000019, Loss: 0.1776
+Epoch: 177, Dataset: test, Dice: 0.9369, IoU: 0.8864
+Epoch: 177, Dataset: val, Dice: 0.8960, IoU: 0.8349
+2026-12-29 08:48:01.760279 Epoch [178/200], Step [0062/0062], LR: 0.000017, Loss: 0.1872
+Epoch: 178, Dataset: test, Dice: 0.9385, IoU: 0.8874
+Epoch: 178, Dataset: val, Dice: 0.8960, IoU: 0.8347
+2026-12-29 08:48:52.820192 Epoch [179/200], Step [0062/0062], LR: 0.000016, Loss: 0.1778
+Epoch: 179, Dataset: test, Dice: 0.9414, IoU: 0.8916
+Epoch: 179, Dataset: val, Dice: 0.8877, IoU: 0.8242
+2026-12-29 08:49:43.812403 Epoch [180/200], Step [0062/0062], LR: 0.000014, Loss: 0.1793
+Epoch: 180, Dataset: test, Dice: 0.9396, IoU: 0.8887
+Epoch: 180, Dataset: val, Dice: 0.8803, IoU: 0.8180
+2026-12-29 08:50:35.248103 Epoch [181/200], Step [0062/0062], LR: 0.000013, Loss: 0.1776
+Epoch: 181, Dataset: test, Dice: 0.9374, IoU: 0.8868
+Epoch: 181, Dataset: val, Dice: 0.8991, IoU: 0.8377
+### Best Model Saved (Dice improved from 0.8991 to 0.8991) ###
+2026-12-29 08:51:26.965223 Epoch [182/200], Step [0062/0062], LR: 0.000012, Loss: 0.1725
+Epoch: 182, Dataset: test, Dice: 0.9397, IoU: 0.8908
+Epoch: 182, Dataset: val, Dice: 0.8905, IoU: 0.8278
+2026-12-29 08:52:17.766133 Epoch [183/200], Step [0062/0062], LR: 0.000011, Loss: 0.1780
+Epoch: 183, Dataset: test, Dice: 0.9378, IoU: 0.8881
+Epoch: 183, Dataset: val, Dice: 0.8973, IoU: 0.8369
+2026-12-29 08:53:08.414847 Epoch [184/200], Step [0062/0062], LR: 0.000010, Loss: 0.1725
+Epoch: 184, Dataset: test, Dice: 0.9340, IoU: 0.8804
+Epoch: 184, Dataset: val, Dice: 0.8840, IoU: 0.8168
+2026-12-29 08:53:59.043592 Epoch [185/200], Step [0062/0062], LR: 0.000009, Loss: 0.1820
+Epoch: 185, Dataset: test, Dice: 0.9416, IoU: 0.8923
+Epoch: 185, Dataset: val, Dice: 0.8978, IoU: 0.8357
+2026-12-29 08:54:49.944531 Epoch [186/200], Step [0062/0062], LR: 0.000008, Loss: 0.1875
+Epoch: 186, Dataset: test, Dice: 0.9379, IoU: 0.8877
+Epoch: 186, Dataset: val, Dice: 0.8969, IoU: 0.8360
+2026-12-29 08:55:41.440358 Epoch [187/200], Step [0062/0062], LR: 0.000007, Loss: 0.1778
+Epoch: 187, Dataset: test, Dice: 0.9300, IoU: 0.8758
+Epoch: 187, Dataset: val, Dice: 0.8795, IoU: 0.8118
+2026-12-29 08:56:32.931463 Epoch [188/200], Step [0062/0062], LR: 0.000006, Loss: 0.1825
+Epoch: 188, Dataset: test, Dice: 0.9349, IoU: 0.8823
+Epoch: 188, Dataset: val, Dice: 0.8861, IoU: 0.8254
+2026-12-29 08:57:23.661402 Epoch [189/200], Step [0062/0062], LR: 0.000005, Loss: 0.1710
+Epoch: 189, Dataset: test, Dice: 0.9366, IoU: 0.8850
+Epoch: 189, Dataset: val, Dice: 0.8923, IoU: 0.8308
+2026-12-29 08:58:14.352898 Epoch [190/200], Step [0062/0062], LR: 0.000005, Loss: 0.1836
+Epoch: 190, Dataset: test, Dice: 0.9359, IoU: 0.8841
+Epoch: 190, Dataset: val, Dice: 0.8903, IoU: 0.8300
+2026-12-29 08:59:05.161707 Epoch [191/200], Step [0062/0062], LR: 0.000004, Loss: 0.1741
+Epoch: 191, Dataset: test, Dice: 0.9349, IoU: 0.8840
+Epoch: 191, Dataset: val, Dice: 0.8998, IoU: 0.8404
+### Best Model Saved (Dice improved from 0.8991 to 0.8998) ###
+2026-12-29 08:59:55.647782 Epoch [192/200], Step [0062/0062], LR: 0.000003, Loss: 0.1817
+Epoch: 192, Dataset: test, Dice: 0.9378, IoU: 0.8872
+Epoch: 192, Dataset: val, Dice: 0.8885, IoU: 0.8269
+2026-12-29 09:00:46.473192 Epoch [193/200], Step [0062/0062], LR: 0.000003, Loss: 0.1791
+Epoch: 193, Dataset: test, Dice: 0.9413, IoU: 0.8917
+Epoch: 193, Dataset: val, Dice: 0.8860, IoU: 0.8260
+2026-12-29 09:01:37.355213 Epoch [194/200], Step [0062/0062], LR: 0.000003, Loss: 0.1701
+Epoch: 194, Dataset: test, Dice: 0.9341, IoU: 0.8817
+Epoch: 194, Dataset: val, Dice: 0.9015, IoU: 0.8403
+### Best Model Saved (Dice improved from 0.8998 to 0.9015) ###
+2026-12-29 09:02:28.940364 Epoch [195/200], Step [0062/0062], LR: 0.000002, Loss: 0.1918
+Epoch: 195, Dataset: test, Dice: 0.9410, IoU: 0.8918
+Epoch: 195, Dataset: val, Dice: 0.8825, IoU: 0.8201
+2026-12-29 09:03:20.024624 Epoch [196/200], Step [0062/0062], LR: 0.000002, Loss: 0.1751
+Epoch: 196, Dataset: test, Dice: 0.9361, IoU: 0.8842
+Epoch: 196, Dataset: val, Dice: 0.8875, IoU: 0.8273
+2026-12-29 09:04:10.616268 Epoch [197/200], Step [0062/0062], LR: 0.000001, Loss: 0.1758
+Epoch: 197, Dataset: test, Dice: 0.9384, IoU: 0.8879
+Epoch: 197, Dataset: val, Dice: 0.8918, IoU: 0.8327
+2026-12-29 09:05:01.113696 Epoch [198/200], Step [0062/0062], LR: 0.000001, Loss: 0.1773
+Epoch: 198, Dataset: test, Dice: 0.9373, IoU: 0.8871
+Epoch: 198, Dataset: val, Dice: 0.8948, IoU: 0.8356
+2026-12-29 09:05:51.896202 Epoch [199/200], Step [0062/0062], LR: 0.000001, Loss: 0.1747
+Epoch: 199, Dataset: test, Dice: 0.9369, IoU: 0.8861
+Epoch: 199, Dataset: val, Dice: 0.8880, IoU: 0.8218
+2026-12-29 09:06:43.140134 Epoch [200/200], Step [0062/0062], LR: 0.000001, Loss: 0.1878
+Epoch: 200, Dataset: test, Dice: 0.9388, IoU: 0.8895
+Epoch: 200, Dataset: val, Dice: 0.8952, IoU: 0.8369
+
+========================================
+FINAL RESULTS: ClinicDB_MK_UNet_PP_bs8_lr0.0005_e200_augTrue_run1_t20261229-045303
+Best Val Dice: 0.9015
+Best Epoch: 194
+Test Dice at Best Val: 0.9341
+Test IoU at Best Val: 0.8817
+Total Train Time: 14733.69s
+Peak VRAM: 3.55 GB allocated, 3.89 GB reserved
+========================================

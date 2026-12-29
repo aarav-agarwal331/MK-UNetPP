@@ -1,0 +1,4 @@
+MK_UNet_PP | ClinicDB -> ClinicDB test (in-domain, 62 images) | mDICE 0.9341 | mIoU 0.8817 | native mDICE 0.9291 | native mIoU 0.8730
+MK_UNet_PP | ClinicDB -> ColonDB test (unseen, 38 images) | mDICE 0.5764 | mIoU 0.4607 | native mDICE 0.5719 | native mIoU 0.4552
+MK_UNet_PP | ColonDB -> ClinicDB test (unseen, 62 images) | mDICE 0.6253 | mIoU 0.5288 | native mDICE 0.6218 | native mIoU 0.5226
+MK_UNet_PP | ColonDB -> ColonDB test (in-domain, 38 images) | mDICE 0.8667 | mIoU 0.7910 | native mDICE 0.8589 | native mIoU 0.7786
