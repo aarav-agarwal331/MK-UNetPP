@@ -120,7 +120,17 @@ python -W ignore verify_mkunet_pp.py
 
 ## Acknowledgements and citations
 
-This work is built on [MK-UNet](https://github.com/SLDGroup/MK-UNet) by Md Mostafijur Rahman and Radu Marculescu (The University of Texas at Austin), released under the BSD 3-Clause License, which is kept in `LICENSE`. The nested skip design follows UNet++ by Zhou et al.
+This repository is a derivative of [MK-UNet](https://github.com/SLDGroup/MK-UNet) by Md Mostafijur Rahman and Radu Marculescu (System Level Design Group, The University of Texas at Austin), released under the BSD 3-Clause License. Their copyright notice is kept in `LICENSE`.
+
+| Source | What it contributes here |
+|---|---|
+| MK-UNet (Rahman and Marculescu) | `mkunet_network.py` (unmodified), the MKIR block and attention modules reused in `mkunet_pp.py`, the `utils/` code, and the training and test scripts, which are modified here |
+| UNet++ (Zhou, Siddiquee, Tajbakhsh and Liang) | The nested dense skip design |
+| Attention U-Net (Oktay et al.) | The attention gate idea behind GAG |
+| CBAM (Woo, Park, Lee and Kweon) | The channel and spatial attention design |
+| CVC-ClinicDB (Bernal et al.) and CVC-ColonDB (Tajbakhsh et al.) | The polyp datasets. No dataset files are included in this repository |
+
+The MK-UNet authors also thank [EMCAD](https://github.com/SLDGroup/EMCAD), [CASCADE](https://github.com/SLDGroup/CASCADE), [MERIT](https://github.com/SLDGroup/MERIT), [G-CASCADE](https://github.com/SLDGroup/G-CASCADE), [PP-SAM](https://github.com/SLDGroup/PP-SAM), [PraNet](https://github.com/DengPingFan/PraNet) and [Polyp-PVT](https://github.com/DengPingFan/Polyp-PVT), on which their framework is based.
 
 ```
 @inproceedings{rahman2025mk,
@@ -139,5 +149,38 @@ This work is built on [MK-UNet](https://github.com/SLDGroup/MK-UNet) by Md Mosta
   number={6},
   pages={1856--1867},
   year={2020}
+}
+
+@inproceedings{oktay2018attention,
+  title={Attention U-Net: Learning Where to Look for the Pancreas},
+  author={Oktay, Ozan and Schlemper, Jo and Le Folgoc, Loic and Lee, Matthew and Heinrich, Mattias and Misawa, Kazunari and Mori, Kensaku and McDonagh, Steven and Hammerla, Nils Y. and Kainz, Bernhard and Glocker, Ben and Rueckert, Daniel},
+  booktitle={Medical Imaging with Deep Learning},
+  year={2018}
+}
+
+@inproceedings{woo2018cbam,
+  title={CBAM: Convolutional Block Attention Module},
+  author={Woo, Sanghyun and Park, Jongchan and Lee, Joon-Young and Kweon, In So},
+  booktitle={European Conference on Computer Vision},
+  year={2018}
+}
+
+@article{bernal2015wmdova,
+  title={WM-DOVA maps for accurate polyp highlighting in colonoscopy: Validation vs. saliency maps from physicians},
+  author={Bernal, Jorge and S{\'a}nchez, F. Javier and Fern{\'a}ndez-Esparrach, Gloria and Gil, Debora and Rodr{\'\i}guez, Cristina and Vilari{\~n}o, Fernando},
+  journal={Computerized Medical Imaging and Graphics},
+  volume={43},
+  pages={99--111},
+  year={2015}
+}
+
+@article{tajbakhsh2016polyp,
+  title={Automated Polyp Detection in Colonoscopy Videos Using Shape and Context Information},
+  author={Tajbakhsh, Nima and Gurudu, Suryakanth R. and Liang, Jianming},
+  journal={IEEE Transactions on Medical Imaging},
+  volume={35},
+  number={2},
+  pages={630--644},
+  year={2016}
 }
 ```
